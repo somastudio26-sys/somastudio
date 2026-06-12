@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soma | Salud y Bienestar Integral</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-bg: #FDFBF7;
+            --color-primary: #4A5844; /* Verde oliva profundo */
+            --color-secondary: #8F9779; /* Verde suave */
+            --color-accent: #D9C3B0; /* Arena */
+            --color-text: #333333;
+            --color-text-light: #666666;
+            --font-title: 'Playfair Display', serif;
+            --font-body: 'Montserrat', sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: var(--font-body); background-color: var(--color-bg); color: var(--color-text); line-height: 1.6; }
+
+        header { background-color: rgba(253, 251, 247, 0.95); position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.02); }
+        .nav-container { max-width: 1200px; margin: 0 auto; padding: 1.2rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-family: var(--font-title); font-size: 1.8rem; letter-spacing: 3px; color: var(--color-primary); font-weight: 500; text-decoration: none; }
+        .nav-menu { display: flex; list-style: none; gap: 2rem; align-items: center; }
+        .nav-menu a { text-decoration: none; color: var(--color-text-light); font-size: 0.9rem; transition: color 0.3s; }
+        .nav-menu a:hover { color: var(--color-primary); }
+        .btn-nav { background-color: var(--color-primary); color: white !important; padding: 0.6rem 1.2rem; border-radius: 4px; }
+        .btn-nav:hover { background-color: var(--color-secondary); }
+
+        .hero { padding: 11rem 2rem 7rem 2rem; background: linear-gradient(to bottom, #F5EFE6, var(--color-bg)); text-align: center; }
+        .hero-content { max-width: 800px; margin: 0 auto; }
+        .hero h1 { font-family: var(--font-title); font-size: 3rem; color: var(--color-primary); margin-bottom: 1.5rem; font-weight: 400; }
+        .hero p { font-size: 1.1rem; color: var(--color-text-light); margin-bottom: 2.5rem; font-weight: 300; }
+        
+        .btn-primary { display: inline-block; background-color: var(--color-primary); color: white; padding: 1rem 2.5rem; text-decoration: none; border-radius: 4px; font-weight: 500; letter-spacing: 1px; transition: background-color 0.3s; box-shadow: 0 4px 15px rgba(74, 88, 68, 0.15); }
+        .btn-primary:hover { background-color: var(--color-secondary); }
+
+        section { padding: 6rem 2rem; max-width: 1200px; margin: 0 auto; }
+        .section-title { text-align: center; font-family: var(--font-title); font-size: 2.2rem; color: var(--color-primary); margin-bottom: 3.5rem; font-weight: 400; }
+
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+        .service-card { background: white; padding: 2.5rem 2rem; border-radius: 8px; border: 1px solid #ECE9E2; text-align: center; transition: transform 0.3s; }
+        .service-card:hover { transform: translateY(-5px); }
+        .service-card h3 { font-family: var(--font-title); font-size: 1.3rem; color: var(--color-primary); margin-bottom: 1rem; font-weight: 500; }
+        .service-card p { color: var(--color-text-light); font-size: 0.9rem; font-weight: 300; }
+
+        .location-container { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .location-info h3 { font-family: var(--font-title); font-size: 1.8rem; color: var(--color-primary); margin-bottom: 1.5rem; }
+        .location-info p { margin-bottom: 1.5rem; color: var(--color-text-light); font-weight: 300; }
+        .map-box { width: 100%; height: 350px; border-radius: 8px; border: 1px solid #D9C3B0; overflow: hidden; }
+
+        footer { background-color: #F5EFE6; padding: 4rem 2rem; text-align: center; border-top: 1px solid #ECE9E2; }
+        .footer-logo { font-family: var(--font-title); font-size: 2rem; color: var(--color-primary); margin-bottom: 1.5rem; }
+        .footer-links { display: flex; justify-content: center; gap: 2rem; margin-bottom: 2rem; }
+        .footer-links a { text-decoration: none; color: var(--color-text-light); font-size: 0.9rem; }
+        .copy { font-size: 0.8rem; color: #999999; }
+
+        @media (max-width: 768px) {
+            .nav-menu { display: none; }
+            .hero h1 { font-size: 2.2rem; }
+            .location-container { grid-template-columns: 1fr; gap: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">SOMA</a>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#ubicacion">Ubicación</a></li>
+                <li><a href="https://somastudiokoenarehab.site.agendapro.com/ar" target="_blank" class="btn-nav">Agendar Turno</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Un espacio dedicado a tu salud y bienestar integral</h1>
+            <p>En Soma te acompañamos con un enfoque profesional, humano y personalizado para cuidar de vos en cada etapa.</p>
+            <a href="https://somastudiokoenarehab.site.agendapro.com/ar" target="_blank" class="btn-primary">Reservar mi Turno</a>
+        </div>
+    </section>
+
+    <section id="servicios">
+        <h2 class="section-title">Nuestras Especialidades</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Kinesiología de Suelo Pélvico</h3>
+                <p>Evaluación y tratamiento especializado para fortalecer, rehabilitar y cuidar la salud íntima y perineal en las distintas etapas de la vida.</p>
+            </div>
+            <div class="service-card">
+                <h3>Nutrición Integral</h3>
+                <p>Acompañamiento personalizado para construir hábitos sostenibles, respetando los tiempos y necesidades reales de tu cuerpo.</p>
+            </div>
+            <div class="service-card">
+                <h3>Sexología</h3>
+                <p>Un espacio seguro y confidencial de consulta enfocado en el bienestar, la educación y la salud sexual.</p>
+            </div>
+            <div class="service-card">
+                <h3>Cuidado de la Piel</h3>
+                <p>Tratamientos y asesoramiento profesional para mantener la salud, frescura y vitalidad de tu piel desde un enfoque dermatofuncional.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="ubicacion">
+        <div class="location-container">
+            <div class="location-info">
+                <h3>Nuestro Consultorio</h3>
+                <p><strong>Dirección:</strong><br>Edificio Vincere, Local 6<br>Colectora Oeste Ramal Pilar 675<br>Pilar, Buenos Aires</p>
+                <p>Diseñamos un ambiente cálido y confortable para que tu consulta sea una experiencia de total tranquilidad y cuidado.</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Edificio+Vincere+Colectora+Oeste+Ramal+Pilar+675+Pilar" target="_blank" class="btn-primary" style="padding: 0.8rem 1.8rem; font-size: 0.9rem;">Cómo llegar en Google Maps</a>
+            </div>
+            <div class="map-box">
+                <!-- Mapa de Pilar -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3290.457186411516!2d-58.8711415!3d-34.4419614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sEdificio%20Vincere%20Colectora%20Oeste%20Ramal%20Pilar%20675!5e0!3m2!1ses-419!2sar!4v1718220000000!5m2!1ses-419!2sar" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">SOMA</div>
+            <div class="footer-links">
+                <a href="https://somastudiokoenarehab.site.agendapro.com/ar" target="_blank">AgendaPro</a>
+            </div>
+            <p class="copy">&copy; 2026 SOMA. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
